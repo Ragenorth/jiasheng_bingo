@@ -82,5 +82,28 @@ button:hover {
   box-sizing: border-box;
 }
 
+@media (max-width: 460px) {
+  h1#bingo-title {
+    font-size: 18px;          /* Smaller title text */
+    letter-spacing: 0.1em;    /* Adjust letter spacing */
+  }
+
+  .bingo-cell {
+    width: 50px;              /* Smaller cell width */
+    height: 50px;             /* Smaller cell height */
+    font-size: 12px;          /* Smaller font size */
+    padding: 4px 2px;         /* Less padding */
+    margin: 3px;              /* Smaller margin between cells */
+  }
+
+  #bingo-container {
+    gap: 4px;                 /* Less gap between cells in grid */
+  }
+
+  #fill-btn {
+    padding: 8px 14px;        /* Smaller button padding */
+    font-size: 14px;          /* Smaller button text */
+  }
+}
 
 
